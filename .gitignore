@@ -221,3 +221,73 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific exclusions
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+
+# Local datasets
+data/raw/
+data/processed/
+
+# Logs
+logs/
+*.log
+
+# Virtual environments
+.venv/
+venv/
+
+# Database backups
+*.dump
+*.backup
+
+# Power BI temporary files
+*.pbix.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Additional Project Security Exclusions
+# ==========================================
+
+# Database backups
+*.bak
+*.sql.gz
+*.sql.bz2
+*.pgdump
+
+# Local database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local Airflow configuration
+airflow.db
+airflow.cfg
+airflow-webserver.pid
+
+# Power BI files - review before publishing
+*.pbix
+*.pbit
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Windows download metadata
+*:Zone.Identifier
